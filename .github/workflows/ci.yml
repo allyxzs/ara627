@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes (100% offline)
+        run: cargo test
+      - name: Demo, espelho do exemplo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara627
+          ./bin/ara627 demo
+          ./bin/ara627 espelhar --pasta exemplo --saida /tmp/espelho-627
+          ./bin/ara627 verificar /tmp/espelho-627
+          ./bin/ara627 grafico /tmp/grafico-627.svg
+          diff assets/grafico.svg /tmp/grafico-627.svg
