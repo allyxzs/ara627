@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f7efda"/>
+<text x="410" y="46" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#4a3418">ARA 627 · Espelho de Sites</text>
+<text x="410" y="74" text-anchor="middle" font-family="Georgia,serif" font-size="15" fill="#7a5c2e">referências por página da demo · 3 páginas · 5 links internos ok · 1 quebrado</text>
+<rect x="36" y="96" width="748" height="286" rx="18" fill="none" stroke="#b8860b" stroke-width="6"/>
+<rect x="48" y="108" width="724" height="262" rx="12" fill="#fdf8ea" stroke="#d4af37" stroke-width="2"/>
+<text x="228" y="172" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3418">index.html</text>
+<rect x="242" y="150" width="228" height="32" rx="5" fill="#2e7d4f"/>
+<rect x="470" y="150" width="152" height="32" rx="5" fill="#b8860b"/>
+<text x="632" y="172" font-family="Georgia,serif" font-size="14" fill="#4a3418">3 internas · 2 outras</text>
+<text x="228" y="244" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3418">cardapio.html</text>
+<rect x="242" y="222" width="152" height="32" rx="5" fill="#2e7d4f"/>
+<rect x="394" y="222" width="76" height="32" rx="5" fill="#b8860b"/>
+<text x="480" y="244" font-family="Georgia,serif" font-size="14" fill="#4a3418">2 internas · 1 outras</text>
+<text x="228" y="316" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3418">guia/horarios.html</text>
+<rect x="242" y="294" width="152" height="32" rx="5" fill="#2e7d4f"/>
+<text x="404" y="316" font-family="Georgia,serif" font-size="14" fill="#4a3418">2 internas · 0 outras</text>
+<text x="410" y="424" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#7a5c2e">verde: referências internas (reescritas no espelho) · dourado: externas, âncoras e e-mail</text>
+</svg>
