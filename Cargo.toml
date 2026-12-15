@@ -1,0 +1,18 @@
+[package]
+name = "ara627"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 627 Espelho de Sites — cópias navegáveis de páginas, locais e verificáveis, sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara627"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara627"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
